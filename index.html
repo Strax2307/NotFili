@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Téléchargeur TikTok sans filigrane</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Téléchargeur TikTok</h1>
+    <p class="subtitle">Colle le lien d'une vidéo TikTok publique pour la récupérer sans filigrane, en HD.</p>
+
+    <form id="download-form">
+      <input
+        id="url-input"
+        type="url"
+        placeholder="https://www.tiktok.com/@compte/video/..."
+        required
+        autocomplete="off"
+      />
+      <button type="submit">Récupérer</button>
+    </form>
+
+    <p id="status" class="status" role="status"></p>
+
+    <section id="result" class="result" hidden>
+      <img id="video-cover" alt="Aperçu de la vidéo" />
+      <div class="result-info">
+        <p id="video-title" class="video-title"></p>
+        <p id="video-author" class="video-author"></p>
+        <div class="buttons">
+          <a id="download-hd" class="button primary" download>Télécharger (HD, sans filigrane)</a>
+          <a id="download-standard" class="button" download>Télécharger (standard)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

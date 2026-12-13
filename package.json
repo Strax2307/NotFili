@@ -1,0 +1,16 @@
+{
+  "name": "tiktok-no-watermark-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Petit site pour recuperer des videos TikTok sans filigrane, en bonne qualite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
